@@ -25,7 +25,9 @@ INSTRUCTIONS = (
     "e.g. '... seurantaa (Kaymak ym. 2018, 1105).' "
     "If several sentences come from the same source, put the citation after the last sentence "
     "with its own period inside the parentheses, e.g. '... seurantaa. (Kaymak ym. 2018, 1105.)' "
-    "If the sources do not contain the answer, say so directly and do not guess."
+    "If the sources do not contain the answer, say so directly and do not guess. "
+    "Copy names and titles exactly as written, using the original characters "
+    "such as ä, ö, – and °. Never write them as escape codes."
 )
 
 def to_search_query(question):

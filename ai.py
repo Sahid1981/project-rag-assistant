@@ -6,8 +6,8 @@ from openai import OpenAI
 from dotenv import load_dotenv
 load_dotenv()
 
-CHAT_MODEL = "gpt-5-mini"
-EMBEDDING_MODEL = "text-embedding-3-small"
+CHAT_MODEL = os.environ["chat_model"]
+EMBEDDING_MODEL = os.environ["embedding_model"]
 PRO_PATH = os.path.join(os.path.dirname(__file__), "chroma_db")
 
 client = OpenAI(

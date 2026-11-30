@@ -1,4 +1,4 @@
-"""Extracts bibliographic metadata from PDFs and formats citations
+r"""Extracts bibliographic metadata from PDFs and formats citations
 according to Oamk's referencing guide (Harvard style, Finnish).
 
 Usage:  python extract_metadata.py <folder>
@@ -68,18 +68,29 @@ def first_pages_text(path, pages=2, max_chars=6000):
     text = " ".join((p.extract_text() or "") for p in reader.pages[:pages])
     return " ".join(text.split())[:max_chars]
 
-def extract(path): 
-    response = client.chat.completions.create(
-        model=CHAT_MODEL,
-        messages=[
-            {"role": "system", "content": INSTRUCTIONS},
-            {"role": "user", "content": first_pages_text(path)},
-        ],
-        response_format={"type": "json_schema",
-                         "json_schema": {"name": "metadata", "schema": SCHEMA, "strict": True}},                      
-    )
-    return json.loads(response.choices[0].message.content)
+def broken(meta):
+    texts = [meta["title"], meta["publication"] or "", meta["publisher"] or "", meta["pages"] or ""]
+    texts += [a["surname"] + a["given_names"] for a in meta["authors"]]
+    return any(ord(ch) < 32 for text in texts for ch in text)
 
+def extract(path, attempts=3):
+    text = first_pages_text(path)
+    for attempt in range(attempts): 
+        response = client.chat.completions.create(
+            model=CHAT_MODEL,
+            messages=[
+                {"role": "system", "content": INSTRUCTIONS},
+                {"role": "user", "content": first_pages_text(path)},
+            ],
+            response_format={"type": "json_schema",
+                            "json_schema": {"name": "metadata", "schema": SCHEMA, "strict": True}},                      
+        )
+        meta = json.loads(response.choices[0].message.content)
+        if not broken(meta):
+            return meta
+        print(f"  retry {path.name}: broken characters in model output")
+    print(f"  WARNING {path.name}: still broken, fix it by hand in metadata.json")
+    return meta
 #---- Oamk Format ----"
 
 def year_text(meta):

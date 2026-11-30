@@ -1,14 +1,14 @@
 {
   "korhonen_vaha_2019_casing_expansion.pdf": {
     "type": "journal_article",
-    "title": "Thermal expansion and rupture of sausage casings in oven baking at 175\t6\t6225 \u0002C",
+    "title": "Thermal expansion and rupture of sausage casings in oven baking at 175–225 °C",
     "authors": [
       {
         "surname": "Korhonen",
         "given_names": "M."
       },
       {
-        "surname": "V\u0000E4h\u0000E4",
+        "surname": "Vähä",
         "given_names": "A."
       }
     ],
@@ -17,14 +17,14 @@
     "thesis_type": null,
     "volume": "12",
     "issue": "3",
-    "pages": "45\t6\t647",
+    "pages": "45–47",
     "publisher": null,
     "doi": null,
     "url": null,
     "accessed": "30.11.2026",
-    "citation_first": "Korhonen & V\u0000E4h\u0000E4 2019",
-    "citation": "Korhonen & V\u0000E4h\u0000E4 2019",
-    "reference": "Korhonen, M. & V\u0000E4h\u0000E4, A. 2019. Thermal expansion and rupture of sausage casings in oven baking at 175\t6\t6225 \u0002C. Journal of Applied Sausage Studies, 12, 3, s. 45\t6\t647."
+    "citation_first": "Korhonen & Vähä 2019",
+    "citation": "Korhonen & Vähä 2019",
+    "reference": "Korhonen, M. & Vähä, A. 2019. Thermal expansion and rupture of sausage casings in oven baking at 175–225 °C. Journal of Applied Sausage Studies, 12, 3, s. 45–47."
   },
   "lehtinen_2020_scoring_depth.pdf": {
     "type": "thesis",
@@ -37,7 +37,7 @@
     ],
     "year": 2020,
     "publication": "Lakeuden teknillinen yliopisto, degree programme in food technology",
-    "thesis_type": "Diplomity\u0006\"",
+    "thesis_type": "Diplomityö",
     "volume": null,
     "issue": null,
     "pages": null,
@@ -47,7 +47,7 @@
     "accessed": "30.11.2026",
     "citation_first": "Lehtinen 2020",
     "citation": "Lehtinen 2020",
-    "reference": "Lehtinen, A. 2020. The effect of scoring pattern and depth on the splitting of oven sausages. Diplomity\u0006\". Lakeuden teknillinen yliopisto, degree programme in food technology."
+    "reference": "Lehtinen, A. 2020. The effect of scoring pattern and depth on the splitting of oven sausages. Diplomityö. Lakeuden teknillinen yliopisto, degree programme in food technology."
   },
   "makela_et_al_2021_mustard_barrier.pdf": {
     "type": "conference_paper",
