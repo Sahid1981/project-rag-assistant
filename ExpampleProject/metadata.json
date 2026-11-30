@@ -1,0 +1,133 @@
+{
+  "korhonen_vaha_2019_casing_expansion.pdf": {
+    "type": "journal_article",
+    "title": "Thermal expansion and rupture of sausage casings in oven baking at 175\t6\t6225 \u0002C",
+    "authors": [
+      {
+        "surname": "Korhonen",
+        "given_names": "M."
+      },
+      {
+        "surname": "V\u0000E4h\u0000E4",
+        "given_names": "A."
+      }
+    ],
+    "year": 2019,
+    "publication": "Journal of Applied Sausage Studies",
+    "thesis_type": null,
+    "volume": "12",
+    "issue": "3",
+    "pages": "45\t6\t647",
+    "publisher": null,
+    "doi": null,
+    "url": null,
+    "accessed": "30.11.2026",
+    "citation_first": "Korhonen & V\u0000E4h\u0000E4 2019",
+    "citation": "Korhonen & V\u0000E4h\u0000E4 2019",
+    "reference": "Korhonen, M. & V\u0000E4h\u0000E4, A. 2019. Thermal expansion and rupture of sausage casings in oven baking at 175\t6\t6225 \u0002C. Journal of Applied Sausage Studies, 12, 3, s. 45\t6\t647."
+  },
+  "lehtinen_2020_scoring_depth.pdf": {
+    "type": "thesis",
+    "title": "The effect of scoring pattern and depth on the splitting of oven sausages",
+    "authors": [
+      {
+        "surname": "Lehtinen",
+        "given_names": "A."
+      }
+    ],
+    "year": 2020,
+    "publication": "Lakeuden teknillinen yliopisto, degree programme in food technology",
+    "thesis_type": "Diplomity\u0006\"",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "doi": null,
+    "url": null,
+    "accessed": "30.11.2026",
+    "citation_first": "Lehtinen 2020",
+    "citation": "Lehtinen 2020",
+    "reference": "Lehtinen, A. 2020. The effect of scoring pattern and depth on the splitting of oven sausages. Diplomity\u0006\". Lakeuden teknillinen yliopisto, degree programme in food technology."
+  },
+  "makela_et_al_2021_mustard_barrier.pdf": {
+    "type": "conference_paper",
+    "title": "Mustard as a moisture barrier in oven-baked sausages: effects on surface drying, splitting and sensory quality",
+    "authors": [
+      {
+        "surname": "Mäkelä",
+        "given_names": "J."
+      },
+      {
+        "surname": "Rautio",
+        "given_names": "S."
+      },
+      {
+        "surname": "Salmi",
+        "given_names": "P."
+      }
+    ],
+    "year": 2021,
+    "publication": "Proceedings of the 4th Nordic Symposium on Oven Cookery",
+    "thesis_type": null,
+    "volume": null,
+    "issue": null,
+    "pages": "112–114",
+    "publisher": "Nordic Society for Domestic Food Science",
+    "doi": null,
+    "url": null,
+    "accessed": "30.11.2026",
+    "citation_first": "Mäkelä, Rautio & Salmi 2021",
+    "citation": "Mäkelä ym. 2021",
+    "reference": "Mäkelä, J., Rautio, S. & Salmi, P. 2021. Mustard as a moisture barrier in oven-baked sausages: effects on surface drying, splitting and sensory quality. Teoksessa Proceedings of the 4th Nordic Symposium on Oven Cookery, s. 112–114. Nordic Society for Domestic Food Science."
+  },
+  "salo_niemi_2022_oven_profiles.pdf": {
+    "type": "report",
+    "title": "Temperature profiles of household ovens during sausage baking: a test of 14 ovens",
+    "authors": [
+      {
+        "surname": "Salo",
+        "given_names": "K."
+      },
+      {
+        "surname": "Niemi",
+        "given_names": "T."
+      }
+    ],
+    "year": 2022,
+    "publication": "Research report 7/2022",
+    "thesis_type": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Imaginary Institute of Sausage Technology",
+    "doi": null,
+    "url": null,
+    "accessed": "30.11.2026",
+    "citation_first": "Salo & Niemi 2022",
+    "citation": "Salo & Niemi 2022",
+    "reference": "Salo, K. & Niemi, T. 2022. Temperature profiles of household ovens during sausage baking: a test of 14 ovens. Research report 7/2022. Imaginary Institute of Sausage Technology."
+  },
+  "virtanen_2015_history.pdf": {
+    "type": "book",
+    "title": "A Short History of the Finnish Oven Sausage",
+    "authors": [
+      {
+        "surname": "Virtanen",
+        "given_names": "E."
+      }
+    ],
+    "year": 2015,
+    "publication": null,
+    "thesis_type": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Kuvitelma Press",
+    "doi": null,
+    "url": null,
+    "accessed": "30.11.2026",
+    "citation_first": "Virtanen 2015",
+    "citation": "Virtanen 2015",
+    "reference": "Virtanen, E. 2015. A Short History of the Finnish Oven Sausage. Kuvitelma Press."
+  }
+}
