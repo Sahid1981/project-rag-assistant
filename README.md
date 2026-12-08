@@ -13,11 +13,11 @@ Sources are often English-language academic papers, while the project/thesis its
 5. **UI** (`app.py`): a Streamlit app that also works in a phone browser.
 ## Setup
  
-You need Python 3.10 or later and access to Azure OpenAI with one chat model deployment and one embedding model deployment. The model names can be changed in `ai.py`.
+You need Python 3.10 or later and access to Azure OpenAI with one chat model deployment and one embedding model deployment. The model names are set in `.env`.
  
 ```powershell
-git clone https://github.com/Sahid1981/opinnaytetyo-rag-avustaja.git
-cd opinnaytetyo-rag-avustaja
+git clone https://github.com/Sahid1981/project-rag-assistant.git
+cd project-rag-assistant
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
